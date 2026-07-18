@@ -8,7 +8,6 @@ for i in range(len(alice_key)):
         errors += 1
 error_rate = (errors/len(alice_key)) * 100
 
-print(f"Error rate: {error_rate}")
 
 print(f"Suppose Alice has the key: {alice_key}")
 print(f"And Bob has the key: {bob_key}")
